@@ -1,0 +1,112 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KwaMakhoba Restaurant | Authentic Cuisine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">Kwa<span>Makhoba</span></div>
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a ></li>
+                        <li><a href="#services">Services</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="track-order.html">Track Order</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-icons">
+                <button class="icon-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="icon-btn" id="loginBtn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Welcome to KwaMakhoba Restaurant</h1>
+            <p>Experience the authentic taste of traditional cuisine prepared with love and the finest ingredients. From family recipes passed down through generations to modern culinary delights.</p>
+            <a href="menu.html" class="btn">Order Now</a>
+        </div>
+    </section>
+   
+    <!-- Order Tracking Section -->
+    <section id="track-order">
+        <div class="container">
+            <div class="section-title">
+                <h2>Track Your Order</h2>
+                <p>Enter your order number to track the status of your delivery in real-time.</p>
+            </div>
+            
+            <div class="track-order-container">
+                <form class="track-order-form" id="trackOrderForm">
+                    <input type="text" placeholder="Enter your order number" required>
+                    <button type="submit" class="btn">Track Order</button>
+                </form>
+                
+                <div class="order-status" id="orderStatus">
+                    <h3>Order Status: <span id="statusText">Preparing</span></h3>
+                    <div class="status-item">
+                        <div class="status-icon active">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div>
+                            <h4>Order Received</h4>
+                            <p>We've received your order and our chefs are preparing it.</p>
+                        </div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon active">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div>
+                            <h4>Cooking in Progress</h4>
+                            <p>Your meal is being prepared with the freshest ingredients.</p>
+                        </div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div>
+                            <h4>Out for Delivery</h4>
+                            <p>Your order is on its way to your location.</p>
+                        </div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div>
+                            <h4>Delivered</h4>
+                            <p>Your order has been delivered. Enjoy your meal!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>

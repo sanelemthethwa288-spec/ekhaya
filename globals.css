@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #14110f;
+  --color-charcoal-soft: #211c19;
+  --color-ash: #3a322d;
+  --color-flame: #e03a12;
+  --color-flame-dark: #b52c0a;
+  --color-ember: #f6a323;
+  --color-cream: #fdf8f1;
+  --color-cream-dark: #f3e8d8;
+  --color-veld: #2f6b3c;
+
+  --font-display: "Outfit", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+
+  --animate-rise: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade: fade 0.5s ease-out both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(224, 58, 18, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(224, 58, 18, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(224, 58, 18, 0);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+@layer components {
+  .btn,
+  .btn-primary,
+  .btn-dark,
+  .btn-outline,
+  .btn-whatsapp {
+    @apply inline-flex min-h-[48px] select-none items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-200 active:scale-[0.97];
+  }
+  .btn-primary {
+    @apply bg-flame text-white shadow-lg shadow-flame/25 hover:bg-flame-dark;
+  }
+  .btn-dark {
+    @apply bg-charcoal text-cream hover:bg-charcoal-soft;
+  }
+  .btn-outline {
+    @apply border-2 border-charcoal/15 bg-white/70 text-charcoal hover:border-flame hover:text-flame;
+  }
+  .btn-whatsapp {
+    @apply bg-[#25D366] text-white shadow-lg shadow-[#25D366]/25 hover:bg-[#1eb857];
+  }
+  .card {
+    @apply rounded-3xl bg-white shadow-[0_10px_40px_-18px_rgba(20,17,15,0.35)] ring-1 ring-black/5;
+  }
+  .input {
+    @apply w-full rounded-2xl border border-charcoal/12 bg-white px-4 py-3 text-base text-charcoal outline-none transition placeholder:text-charcoal/35 focus:border-flame focus:ring-4 focus:ring-flame/12 min-h-[48px];
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-charcoal/75;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider;
+  }
+  .section {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .heading {
+    @apply font-display font-extrabold tracking-tight;
+  }
+}
+
+.pulse-ring {
+  animation: pulseRing 1.8s infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.grill-texture {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 2px,
+    transparent 2px,
+    transparent 16px
+  );
+}

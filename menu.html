@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KwaMakhoba Restaurant | Authentic Cuisine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">Kwa<span>Makhoba</span></div>
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a ></li>
+                        <li><a href="#services">Services</a></li>
+            
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="track-order.html">Track Order</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-icons">
+                <button class="icon-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="icon-btn" id="loginBtn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+      <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Discover our delicious selection of traditional and contemporary dishes made with the freshest ingredients.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1381&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Traditional Beef Stew</h3>
+                        <p>Tender beef slow-cooked with aromatic spices and served with steamed rice.</p>
+                        <div class="menu-footer">
+                            <div class="price">R120</div>
+                            <button class="add-to-cart" data-item="Traditional Beef Stew" data-price="120">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1365&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Chicken Curry</h3>
+                        <p>Spicy chicken curry with fragrant rice and a side of fresh salad.</p>
+                        <div class="menu-footer">
+                            <div class="price">R95</div>
+                            <button class="add-to-cart" data-item="Chicken Curry" data-price="95">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Vegetable Platter</h3>
+                        <p>Fresh seasonal vegetables grilled to perfection with our secret seasoning.</p>
+                        <div class="menu-footer">
+                            <div class="price">R85</div>
+                            <button class="add-to-cart" data-item="Vegetable Platter" data-price="85">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Fish & Chips</h3>
+                        <p>Crispy battered fish served with golden fries and homemade tartar sauce.</p>
+                        <div class="menu-footer">
+                            <div class="price">R110</div>
+                            <button class="add-to-cart" data-item="Fish & Chips" data-price="110">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            
+            <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Fish & Chips</h3>
+                        <p>Crispy battered fish served with golden fries and homemade tartar sauce.</p>
+                        <div class="menu-footer">
+                            <div class="price">R110</div>
+                            <button class="add-to-cart" data-item="Fish & Chips" data-price="110">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="menu-content">
+                        <h3>Fish & Chips</h3>
+                        <p>Crispy battered fish served with golden fries and homemade tartar sauce.</p>
+                        <div class="menu-footer">
+                            <div class="price">R110</div>
+                            <button class="add-to-cart" data-item="Fish & Chips" data-price="110">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="btn" id="viewFullMenu">View Full Menu</button>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
